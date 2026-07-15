@@ -17,10 +17,10 @@ import (
 func main() {
 
 	if err := godotenv.Load(); err != nil {
-		log.Fatal("❌ Error loading .env")
+		log.Fatal(" Error loading .env")
 	}
 
-	log.Println("✅ Environment Loaded")
+	log.Println(" Environment Loaded")
 
 	config.ConnectDatabase()
 	config.ConnectRedis()
@@ -36,7 +36,7 @@ func main() {
 
 	port := os.Getenv("PORT")
 
-	log.Println("🚀 Server Running On Port :", port)
+	log.Println("Server Running On Port :", port)
 
 	router.Run(":" + port)
 }

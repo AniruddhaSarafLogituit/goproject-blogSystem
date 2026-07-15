@@ -26,8 +26,8 @@ func ConnectRedis() {
 	_, err := RedisClient.Ping(Ctx).Result()
 
 	if err != nil {
-		log.Fatal("❌ Redis Connection Failed :", err)
+		log.Fatal(" Redis Connection Failed :", err)
 	}
 
-	log.Println("✅ Redis Connected")
+	log.Println("Redis Connected")
 }

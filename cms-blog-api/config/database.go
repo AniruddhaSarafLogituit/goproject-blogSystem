@@ -27,7 +27,7 @@ func ConnectDatabase() {
 	db, err := gorm.Open(mysql.Open(dsn), &gorm.Config{})
 
 	if err != nil {
-		log.Fatal("❌ Failed to connect MySQL :", err)
+		log.Fatal(" Failed to connect MySQL :", err)
 	}
 
 	DB = db
@@ -35,9 +35,9 @@ func ConnectDatabase() {
 	err = DB.AutoMigrate(&models.Blog{})
 
 	if err != nil {
-		log.Fatal("❌ Migration Failed :", err)
+		log.Fatal(" Migration Failed :", err)
 	}
 
-	log.Println("✅ MySQL Connected")
-	log.Println("✅ Blog Table Migrated")
+	log.Println(" MySQL Connected")
+	log.Println(" Blog Table Migrated")
 }
